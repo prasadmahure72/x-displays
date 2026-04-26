@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ffffff;
+  font-family: serif;
+  padding: 2rem;
+}
+
+.container {
+  max-width: 600px;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  font-family: serif;
+  margin-bottom: 1.2rem;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.4rem;
+  gap: 0.4rem;
+}
+
+.field label {
+  font-size: 1rem;
+  font-family: serif;
+  white-space: nowrap;
+}
+
+.field input {
+  font-size: 1rem;
+  padding: 0.2rem 0.4rem;
+  border: 1px solid #999;
+  width: 220px;
+}
+
+button {
+  margin-top: 0.5rem;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: 1px solid #999;
+  background-color: #f0f0f0;
+}
+
+.result {
+  margin-top: 1rem;
+  font-size: 1rem;
+  font-family: serif;
+}
